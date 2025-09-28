@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://b5w3c1kgotyxk"]
+
+[ext_resource type="PackedScene" uid="uid://c8xdp0i5blgoc" path="res://scene/player.tscn" id="1_dbls1"]
+[ext_resource type="Texture2D" uid="uid://5036jsqo7x06" path="res://sprites/background_0.png" id="2_dbls1"]
+
+[node name="Game" type="Node2D"]
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("1_dbls1")]
+z_index = 5
+
+[node name="Background0" type="Sprite2D" parent="."]
+position = Vector2(54, 18)
+texture = ExtResource("2_dbls1")
